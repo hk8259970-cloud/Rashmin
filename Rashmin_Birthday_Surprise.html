@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090d">
+<title>Happy Birthday, Rashmin!</title>
+<style>
+:root{--gold:#e8c77a;--cream:#fff4dc;--muted:#c9bda8;--bg:#09090d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#29202a 0%,#111017 42%,#08080c 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:53px 53px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.wrap{width:min(900px,92%);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 18px;position:relative}
+.eyebrow{font:600 .72rem/1.4 Arial,sans-serif;letter-spacing:.36em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(3.4rem,12vw,7.6rem);line-height:.92;font-weight:400;margin:22px 0 18px;letter-spacing:-.055em}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.sub{font:1rem/1.8 Arial,sans-serif;color:var(--muted);max-width:520px;margin:0 auto 30px}
+button{border:1px solid var(--gold);background:linear-gradient(135deg,#e8c77a,#b88b45);color:#17120b;padding:15px 25px;border-radius:999px;font:700 .78rem Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 35px #d5a94b30;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+.scroll{position:absolute;bottom:25px;color:#a99b85;font: .65rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+section{padding:78px 0}
+.panel{border:1px solid #d8b96b45;background:linear-gradient(145deg,#ffffff0b,#ffffff03);border-radius:25px;padding:clamp(25px,6vw,55px);box-shadow:0 25px 90px #0005;backdrop-filter:blur(8px)}
+h2{font-size:clamp(2rem,7vw,3.6rem);font-weight:400;text-align:center;margin:12px 0 18px}
+.gold{color:var(--gold);font-style:italic}
+.center{text-align:center}
+.message{font-size:1.14rem;line-height:1.95;color:#e6dac6;text-align:center;max-width:650px;margin:25px auto 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.card{padding:25px 17px;text-align:center;border:1px solid #d8b96b38;border-radius:18px;background:#ffffff08}
+.card .emoji{font-size:2rem}
+.card h3{font-weight:400;color:var(--gold);font-size:1.25rem;margin:14px 0 8px}
+.card p{font: .88rem/1.65 Arial,sans-serif;color:var(--muted);margin:0}
+.final{padding-bottom:100px}
+.signature{font-style:italic;color:var(--gold);font-size:1.2rem;margin-top:28px}
+footer{text-align:center;padding:0 20px 35px;color:#8e8375;font: .72rem Arial,sans-serif;letter-spacing:.1em}
+#surprise{display:none}
+#surprise.show{display:block;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.music{position:fixed;right:16px;bottom:16px;z-index:10;background:#17151bdc;color:var(--gold);border:1px solid #d8b96b70;padding:11px 15px;font-size:.68rem;box-shadow:none}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.card{padding:22px}.hero{min-height:94svh}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">A little something for you</div>
+    <h1>Happy Birthday,<span>Rashmin</span></h1>
+    <p class="sub">A day as lovely as the little moments that make life brighter. Your surprise is waiting.</p>
+    <button id="openBtn" type="button">Open your surprise ✦</button>
+  </div>
+  <div class="scroll">A little birthday magic ↓</div>
+</header>
+
+<main id="surprise">
+  <section>
+    <div class="wrap panel">
+      <div class="eyebrow center">Today is all about you</div>
+      <h2>Make a wish, <span class="gold">Rashmin.</span></h2>
+      <p class="message">Wishing you a birthday filled with genuine smiles, unexpected happiness, and moments you'll want to remember. May the year ahead bring you new adventures, beautiful opportunities, and plenty of reasons to feel proud of yourself.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow center">A few wishes for your new chapter</div>
+      <h2>May life bring you…</h2>
+      <div class="cards">
+        <article class="card"><div class="emoji">✨</div><h3>Little joys</h3><p>The kind of happiness that finds you on ordinary days.</p></article>
+        <article class="card"><div class="emoji">🌷</div><h3>Good people</h3><p>Kind hearts, honest laughter, and memories worth keeping.</p></article>
+        <article class="card"><div class="emoji">🌙</div><h3>Big dreams</h3><p>The courage to chase what matters and the chance to make it real.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap panel center">
+      <div class="eyebrow">One last thing</div>
+      <h2>Keep being <span class="gold">wonderful.</span></h2>
+      <p class="message">Never forget how much beauty there is in being yourself. Here's to another year of growing, glowing, laughing, and making unforgettable memories.</p>
+      <div class="signature">Have the happiest birthday! ♡</div>
+      <p style="font: .75rem Arial,sans-serif;color:#a99b85;margin-top:25px">Made with warm wishes, just for you.</p>
+    </div>
+  </section>
+</main>
+<footer>✦ &nbsp; A LITTLE BIRTHDAY SURPRISE &nbsp; ✦</footer>
+<button class="music" id="musicBtn" type="button" aria-pressed="false">♫ Gentle tones: off</button>
+<script>
+const openBtn=document.getElementById('openBtn');
+const surprise=document.getElementById('surprise');
+openBtn.addEventListener('click',()=>{
+  surprise.classList.add('show');
+  openBtn.textContent='Surprise opened ✦';
+  openBtn.disabled=true;
+  surprise.scrollIntoView({behavior:'smooth',block:'start'});
+  burst();
+});
+function burst(){
+  const symbols=['✦','✧','♡','✿','·'];
+  for(let i=0;i<38;i++){
+    const el=document.createElement('span');
+    el.className='confetti';
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=Math.random()*100+'vw';
+    el.style.color=['#e8c77a','#f4d9df','#fff4dc'][Math.floor(Math.random()*3)];
+    el.style.fontSize=(12+Math.random()*17)+'px';
+    el.style.animationDuration=(3+Math.random()*3)+'s';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),6500);
+  }
+}
+// Optional soft generated tones; no external song or copyrighted audio is used.
+let audioCtx=null,oscillators=[],playing=false;
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{
+  if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended') await audioCtx.resume();
+  if(!playing){
+    [261.63,329.63,392,493.88].forEach((freq,i)=>{
+      const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+      osc.type='sine';osc.frequency.value=freq;
+      gain.gain.value=.012;
+      osc.connect(gain);gain.connect(audioCtx.destination);osc.start();
+      oscillators.push({osc,gain});
+    });
+    playing=true;musicBtn.textContent='♫ Gentle tones: on';musicBtn.setAttribute('aria-pressed','true');
+  }else{
+    oscillators.forEach(({osc,gain})=>{gain.gain.setTargetAtTime(0,audioCtx.currentTime,.04);osc.stop(audioCtx.currentTime+.2)});
+    oscillators=[];playing=false;musicBtn.textContent='♫ Gentle tones: off';musicBtn.setAttribute('aria-pressed','false');
+  }
+});
+</script>
+</body>
+</html>
